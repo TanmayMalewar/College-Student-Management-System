@@ -1,41 +1,53 @@
-# Flask Students Management App
+# Student Management System
 
-This is a simple Flask web application to manage students' information using a SQLite database and SQLAlchemy for database interactions. The app allows you to:
-- View all student records
-- Add new student records
+## Overview
+
+Student Management System is a web-based application developed using Python Flask and SQLite. It helps users manage student records in a simple and organized way.
 
 ## Features
-- **CRUD Operations**: Add and view student records.
-- **Flask SQLAlchemy**: Database ORM for managing data.
-- **SQLite**: Local database for development.
-- **Bootstrap**: For basic styling of the web interface.
 
----
+* Add new students
+* View all student records
+* Store student information in a database
+* Simple and user-friendly interface
 
-## Tech Stack
-- **Frontend**: HTML, CSS (with Bootstrap)
-- **Backend**: Python (Flask Framework)
-- **Database**: SQLite (local development)
+## Technologies Used
+
+* Python
+* Flask
+* SQLite
+* HTML
+* CSS
+
+## How to Run the Project
+
+1. Download the project files.
+2. Install the required libraries.
+3. Run the application using:
+
+python app.py
+
+4. Open your browser and visit:
+
+http://127.0.0.1:5000
+
+## Project Structure
+
+* app.py - Main application file
+* templates - HTML pages
+* instance - Database files
+* README.md - Project documentation
 
 
----
-
-## Installation Guide
-
-### Prerequisites
-- Python 3.8 or later
-- pip (Python package manager)
-
-### Steps to Run Locally
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/Qoslaye/flask-students-Management-app.git
-   cd flask-students-Management-app
 
 
-   ---
-## 📸 Screenshot
----
-<img width="928" alt="1" src="https://github.com/user-attachments/assets/0eaf44c0-5e9c-4337-bc98-f2b692ffa5c0">
-<img width="926" alt="2" src="https://github.com/user-attachments/assets/cc6c3dec-3f87-49c9-b955-04313813c92c">
-<img width="940" alt="3" src="https://github.com/user-attachments/assets/fc522675-b620-44b1-a843-48b9aedc642a">
+## Future Improvements
+
+* Student search functionality
+* Student update and delete features
+* User authentication
+* Better user interface
+
+## Author
+
+Tanmay Malewar
